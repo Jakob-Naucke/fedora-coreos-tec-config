@@ -9,7 +9,8 @@ size: 10
 # Additional default kernel arguments injected into disk images
 extra-kargs:
     # Disable SMT on systems vulnerable to MDS or any similar future issue.
-    - mitigations=auto,nosmt
+    - mitigations=auto,nosmt,no_cross_thread
+    - rd.systemd.debug_shell=ttyS0
 
 # VMware OVA settings.
 ## VMware hardware versions: https://kb.vmware.com/s/article/1003746
